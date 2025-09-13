@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZyraTrack</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🏃 ZyraTrack</h1>
+  <p class="subtitle">Tu compañero para registrar entrenamientos</p>
+
+  <!-- Formulario -->
+  <form id="training-form">
+    <input type="number" id="distance" placeholder="Distancia (km)" required step="0.01">
+    <input type="time" id="time" required>
+    <select id="type" required>
+      <option value="fondo">Fondo</option>
+      <option value="series">Series</option>
+      <option value="subida">Subida</option>
+      <option value="otro">Otro</option>
+    </select>
+    <input type="text" id="notes" placeholder="Notas / Sensaciones">
+    <button type="submit">Guardar</button>
+  </form>
+
+  <!-- Tabla -->
+  <h2>📋 Mis entrenamientos</h2>
+  <table id="training-table">
+    <thead>
+      <tr>
+        <th>Distancia (km)</th>
+        <th>Tiempo</th>
+        <th>Ritmo (min/km)</th>
+        <th>Tipo</th>
+        <th>Notas</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
